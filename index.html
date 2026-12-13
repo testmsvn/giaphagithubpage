@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phùng Tộc Gia Phả</title>
+  <script src="./config.js"></script>
+</head>
+<body>
+  <p>Đang mở gia phả… Nếu trang không tự chuyển, <a href="./Index.html">bấm vào đây</a>.</p>
+  <script>
+    try {
+      localStorage.setItem("giapha.gasApiUrl", window.GIAPHA_GAS_API_URL || "");
+    } catch (e) {}
+    location.replace("./Index.html" + location.search + location.hash);
+  </script>
+</body>
+</html>
